@@ -25,3 +25,4 @@ Day 22: Tech Stack Fingerprinting Mechanics
 Day 23: Spidering and Web Crawling Rules
 Day 23: Spidering and Web Crawling Rules
 Day 24: Virtual Host Discovery Mechanics
+Day 24: Virtual Host Discovery Mechanics
