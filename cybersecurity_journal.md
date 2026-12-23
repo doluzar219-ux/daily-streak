@@ -28,3 +28,4 @@ Day 24: Virtual Host Discovery Mechanics
 Day 24: Virtual Host Discovery Mechanics
 Day 24: Virtual Host Discovery Mechanics
 Day 24: Virtual Host Discovery Mechanics
+Day 24: Virtual Host Discovery Mechanics
