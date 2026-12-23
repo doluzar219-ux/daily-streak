@@ -27,3 +27,4 @@ Day 23: Spidering and Web Crawling Rules
 Day 24: Virtual Host Discovery Mechanics
 Day 24: Virtual Host Discovery Mechanics
 Day 24: Virtual Host Discovery Mechanics
+Day 24: Virtual Host Discovery Mechanics
