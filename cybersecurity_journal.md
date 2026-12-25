@@ -30,3 +30,4 @@ Day 24: Virtual Host Discovery Mechanics
 Day 24: Virtual Host Discovery Mechanics
 Day 24: Virtual Host Discovery Mechanics
 Day 25: OSINT Automation Scripting
+Day 26: Dark Web Monitoring Fundamentals
