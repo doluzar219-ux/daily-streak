@@ -35,3 +35,4 @@ Day 27: Public Code Search Engine Queries
 Day 28: Recon-ng Framework Workflow
 Day 28: Recon-ng Framework Workflow
 Day 29: Amass Graph Database Mapping
+Day 30: Maltego Entity Relationship Analysis
