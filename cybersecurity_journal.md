@@ -37,3 +37,4 @@ Day 28: Recon-ng Framework Workflow
 Day 29: Amass Graph Database Mapping
 Day 30: Maltego Entity Relationship Analysis
 Day 30: Maltego Entity Relationship Analysis
+Day 31: Passive DNS History Analysis
