@@ -39,3 +39,4 @@ Day 30: Maltego Entity Relationship Analysis
 Day 30: Maltego Entity Relationship Analysis
 Day 31: Passive DNS History Analysis
 Day 31: Passive DNS History Analysis
+Day 32: Wireshark Packet Analysis Basics
