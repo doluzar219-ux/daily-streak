@@ -41,3 +41,4 @@ Day 31: Passive DNS History Analysis
 Day 31: Passive DNS History Analysis
 Day 32: Wireshark Packet Analysis Basics
 Day 33: ARP Poisoning & MITM Mechanics
+Day 34: MAC Address Spoofing Methods
